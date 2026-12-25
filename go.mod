@@ -6,6 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/andygrunwald/vdf v1.1.0
+	github.com/andygrunwald/vdf/v2 v2.1.0
 	golang.org/x/exp v0.0.0-20261221221335-b60be12c2001
 	golang.org/x/image v0.49.0
 	golang.org/x/sys v0.51.0
