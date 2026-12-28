@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/andygrunwald/vdf"
+	"github.com/andygrunwald/vdf/v2"
 	"golang.org/x/sys/windows/registry"
 )
 
